@@ -1,0 +1,10 @@
+
+
+PS C:\Users\mehta\OneDrive\Desktop\CppProject> cd frontend
+>> npm install
+>> npm run dev   
+
+
+PS C:\Users\mehta\OneDrive\Desktop\CppProject> cd backend 
+>> npm install
+>> node server.js
